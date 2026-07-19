@@ -43,20 +43,6 @@ An intelligent machine learning application designed to detect fraudulent credit
 
 ---
 
-## 📂 Project Structure
-
-```text
-Credit-Card-Fraud-Detection/
-│── app.py
-│── models/
-│── notebooks/
-│── data/
-│── assets/
-│── requirements.txt
-│── README.md
-```
-
----
 
 ## ⚙️ Workflow
 
@@ -103,34 +89,6 @@ The project integrates **SHAP** and **LIME** to improve model transparency by:
 - Identifying the most influential transaction features
 - Visualizing feature importance
 - Helping users understand why a transaction is classified as fraudulent or legitimate
-
----
-
-## 🚀 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/your-username/Credit-Card-Fraud-Detection.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd Credit-Card-Fraud-Detection
-```
-
-Install the required dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the Streamlit application:
-
-```bash
-streamlit run app.py
-```
 
 ---
 
